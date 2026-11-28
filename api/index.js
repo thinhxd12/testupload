@@ -41,7 +41,7 @@ app.get("/trans", async (req, reply) => {
   }
 });
 
-app.get("/speech", async (req, reply) => {
+app.get("/public/speech", async (req, reply) => {
   const { text, lang = "en" } = req.query;
   try {
     const stream = gtts(lang).stream(text);
